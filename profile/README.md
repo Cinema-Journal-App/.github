@@ -10,6 +10,7 @@
   <em>A personal journal for every trip to the cinema.</em>
 </p>
 <p align="center">
+  <a href="https://beetya.ng/cinemajournal"><strong>影见官网</strong></a> ·
   <a href="https://beetya.ng/movie/"><strong>打开网页版</strong></a> ·
   <a href="https://github.com/Cinema-Journal-App/cinema-journal-web/issues">反馈问题</a> ·
   <a href="https://github.com/Cinema-Journal-App/cinema-journal-swiftui/blob/main/docs/sync-protocol.md">同步协议</a>
