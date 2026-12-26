@@ -17,13 +17,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Cinema-Journal-App/cinema-journal-android"><img alt="Android 上的票根列表，展示《银河漫游》的影院、座位与票价" width="26%" src="https://raw.githubusercontent.com/Cinema-Journal-App/.github/main/profile/images/android-tickets.png"></a>
+  <a href="https://github.com/Cinema-Journal-App/cinema-journal-android"><img alt="Android 上《银河漫游》和《雾港来信》的票根" width="29%" src="https://raw.githubusercontent.com/Cinema-Journal-App/.github/main/profile/images/android-records.webp"></a>
   &nbsp;
-  <a href="https://github.com/Cinema-Journal-App/cinema-journal-swiftui"><img alt="iPhone 上的放映模式，正在回看《夏日终曲》" width="26.3%" src="https://raw.githubusercontent.com/Cinema-Journal-App/.github/main/profile/images/ios-screening.png"></a>
+  <a href="https://github.com/Cinema-Journal-App/cinema-journal-swiftui"><img alt="iPhone 上的放映模式，正在回看《夏日终曲》" width="29%" src="https://raw.githubusercontent.com/Cinema-Journal-App/.github/main/profile/images/ios-screening.webp"></a>
   &nbsp;
-  <a href="https://github.com/Cinema-Journal-App/cinema-journal-arkui"><img alt="鸿蒙上的观影地图，按城市查看影院与场次" width="33.8%" src="https://raw.githubusercontent.com/Cinema-Journal-App/.github/main/profile/images/harmony-map.png"></a>
+  <a href="https://github.com/Cinema-Journal-App/cinema-journal-arkui"><img alt="鸿蒙上的《雾港来信》场次详情，渡船海报下是上海场的票根" width="29%" src="https://raw.githubusercontent.com/Cinema-Journal-App/.github/main/profile/images/harmony-detail.webp"></a>
 </p>
-<p align="center"><sub>Android · 票根　 /　 iOS · 放映　 /　 HarmonyOS · 观影地图</sub></p>
+<p align="center"><sub>Android · 票根　 /　 iOS · 放映　 /　 HarmonyOS · 场次详情</sub></p>
 
 同一部电影，第一次看坐在第几排？重映那天，又是在哪座城市？
 
