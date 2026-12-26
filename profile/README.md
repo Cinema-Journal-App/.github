@@ -23,7 +23,7 @@
   &nbsp;
   <a href="https://github.com/Cinema-Journal-App/cinema-journal-arkui"><img alt="鸿蒙上的《雾港来信》场次详情，渡船海报下是上海场的票根" width="29%" src="https://raw.githubusercontent.com/Cinema-Journal-App/.github/main/profile/images/harmony-detail.webp"></a>
 </p>
-<p align="center"><sub>Android · 票根　 /　 iOS · 放映　 /　 HarmonyOS · 场次详情</sub></p>
+<p align="center"><sub>Android 票根　/　iOS 放映　/　鸿蒙场次详情</sub></p>
 
 同一部电影，第一次看坐在第几排？重映那天，又是在哪座城市？
 
